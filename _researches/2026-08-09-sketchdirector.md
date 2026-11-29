@@ -9,7 +9,7 @@ publication: selected-preprint
 agent: true
 code: "https://github.com/GVCLab/SketchDirector"
 project: "https://github.com/GVCLab/SketchDirector"
-github_stars: 19
+github_stars: 20
 ---
 
 {{ page.authors }}

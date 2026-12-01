@@ -7,7 +7,7 @@ year: 2027
 venue: 'AAAI 2027'
 publication: AAAI Conference on Artificial Intelligence (<b>AAAI</b>)
 ccf: A
-authors: "<b class='member'>Jiachen An</b>, Chi-Man Pun📮, <b class='member'>Zhiyuan Li</b>, Xingyilang Yin, <b>Xiaodong Cun</b>📮"
+authors: "<b class='member'>Jiachen An</b>, Chi-Man Pun📮, <b class='member'>Zhiyuan Li</b>, <b class='member'>Xingyilang Yin</b>, <b>Xiaodong Cun</b>📮"
 excerpt: 'Multi-shot audio-video generation with multimodal identity references and independent shot and audio schedules.'
 ---
 

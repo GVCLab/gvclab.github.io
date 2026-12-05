@@ -14,7 +14,7 @@ scholar_checked_on: "2026-10-09"
 arxiv: "2609.25001"
 code: "https://github.com/TencentARC/GameHorizon"
 project: "https://gamehorizon-suite.github.io/"
-github_stars: 604
+github_stars: 605
 ---
 
 {{ page.authors }}

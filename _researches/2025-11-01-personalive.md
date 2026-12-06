@@ -17,7 +17,7 @@ publication: Computer Vision and Pattern Recognition (<b>CVPR</b>)
 live: true
 ccf: A
 highlight_reason: <b style='color:red'>Github 1k Star Club.</b>
-scholar_citations: 12
-github_stars: 4295
+scholar_citations: 13
+github_stars: 4300
 ---
 

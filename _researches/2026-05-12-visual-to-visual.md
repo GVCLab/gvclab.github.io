@@ -7,7 +7,7 @@ year: 2026
 arxiv_url: "https://arxiv.org/abs/2605.12271"
 authors: "Yaofang Liu, Kangning Cui, Meng Chu, Zhaoqing Li, Suiyun Zhang, Jean-Michel Morel, <b>Xiaodong Cun</b>, Haoxuan Che, Rui Liu, Raymond H Chan"
 publication: "Preprint"
-scholar_citations: 0
+scholar_citations: 1
 scholar_url: "https://scholar.google.com/citations?view_op=view_citation&user=p42qwXcAAAAJ&citation_for_view=p42qwXcAAAAJ:V3AGJWp-ZtQC"
 scholar_checked_on: "2026-10-09"
 arxiv: "2605.12271"

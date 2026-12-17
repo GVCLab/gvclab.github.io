@@ -4,22 +4,23 @@ collection: publications
 permalink: /publication/editalive
 excerpt: 'Real-time, instruction-guided character video editing that preserves facial expressions and motion while keeping appearance consistent over long streams.'
 date: 2026-08-27
-year: 2026
-venue: 'ArXiv'
+year: 2027
+venue: 'ICLR 2027'
 arxiv: '2608.27123'
 arxiv_url: https://arxiv.org/abs/2608.27123
 code: https://github.com/GVCLab/EditaLive
 project: https://huai-chang.github.io/EditaLive/
 authors: <b class='member'>Zhiyuan Li</b>, Chi-Man Pun📮, Peng-Tao Jiang📮, Bo Li, <b>Xiaodong Cun</b><span title='Project Lead'>🚩</span>
-publication: selected-preprint
+publication: International Conference on Learning Representations (<b>ICLR</b>)
+ccf: A
 live: true
 github_stars: 155
 ---
 
 {{ page.authors }}
 
-Preprint, {{ page.year }}. Published on August 27, 2026.
+{{ page.publication }}, {{ page.year }}.
 
 {{ page.excerpt }}
 
-[Paper]({{ page.arxiv_url }}) · [PDF](https://arxiv.org/pdf/2608.27123) · [Project Page]({{ page.project }}) · [Code]({{ page.code }})
+[Paper]({{ page.arxiv_url }}) · [PDF](https://arxiv.org/pdf/2608.27123) · [OpenReview](https://openreview.net/forum?id=94s0csPQ5Q) · [Project Page]({{ page.project }}) · [Code]({{ page.code }})

@@ -1,5 +1,10 @@
 [
   {
+    "time": "2026/12",
+    "link": "gvclab.github.io",
+    "description": "<a href='/publication/cad-wam.html'>CAD-WAM</a> and <a href='/publication/editalive.html'>EditaLive!</a> were accepted at <b>ICLR 2027</b>!"
+  },
+  {
     "time": "2026/8",
     "link": "gvclab.github.io",
     "description": "<a href='/publication/t2m-gpt-plus'>T2M-GPT+</a> is accepted by <b>TPAMI</b>!"

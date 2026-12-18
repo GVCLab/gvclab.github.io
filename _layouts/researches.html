@@ -41,16 +41,25 @@ bodyClass: "page-researches"
 .researches .author-list a, .researches .author-list b { color:inherit; }
 .researches .author-list .author-xiaodong { color:var(--gvc-orange); }
 .research-card-highlight { color:var(--gvc-orange); font-size:12px; line-height:1.55; margin-top:9px; }
-.research-card-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; padding-top:17px; }
-.researches .research-card-actions a { --action-color:#386a98; --action-bg:#f0f6fc; --action-border:#c9dff0; flex:1 1 0; min-width:0; min-height:38px; display:flex; align-items:center; justify-content:center; padding:5px 6px; border:1px solid var(--action-border); border-radius:7px; background:var(--action-bg); color:var(--action-color); box-shadow:0 2px 0 var(--action-border); font-size:11px; font-weight:700; letter-spacing:.01em; text-decoration:none; transition:transform .18s ease, box-shadow .18s ease, background .18s ease; }
-.research-card-actions .action-label { display:inline-flex; justify-content:center; align-items:center; gap:5px; white-space:nowrap; }
-.research-card-actions svg { width:21px; height:21px; flex:none; padding:4px; border-radius:50%; background:rgba(255,255,255,.8); }
-.researches .research-card-actions .action-paper { --action-color:#356995; --action-bg:#eef6fc; --action-border:#c8dfef; }
-.researches .research-card-actions .action-project { --action-color:#88609c; --action-bg:#f8f1fa; --action-border:#e5d4ea; }
-.researches .research-card-actions .action-code { --action-color:#39775d; --action-bg:#eef8f1; --action-border:#cce5d4; }
-.researches .research-card-actions a:hover { color:var(--action-color); transform:translateY(-2px); box-shadow:0 4px 0 var(--action-border); filter:none; }
-.researches .research-card-actions a:focus-visible { outline:2px solid var(--action-color); outline-offset:3px; }
-.researches .research-card-actions a:active { transform:translateY(1px); box-shadow:0 1px 0 var(--action-border); }
+.research-card-actions { display:flex; flex-wrap:wrap; gap:6px; margin-top:auto; padding-top:12px; }
+.researches .research-card-actions a {
+  display:inline-flex; align-items:center; min-height:26px; padding:4px 8px;
+  background:var(--action-bg); color:var(--action-color);
+  font-size:11px; line-height:1.3; font-weight:600; text-decoration:none;
+  transition:background-color .15s ease;
+}
+.research-card-actions .action-label { display:inline-flex; align-items:center; gap:4px; white-space:nowrap; }
+.research-card-actions svg { width:13px; height:13px; flex:none; }
+.research-card-actions .action-paper { --action-color:#326590; --action-bg:#eff6fc; --action-hover:#daebfa; }
+.research-card-actions .action-project { --action-color:#79528e; --action-bg:#f7f2fa; --action-hover:#ecdef4; }
+.research-card-actions .action-code { --action-color:#327054; --action-bg:#eef7f2; --action-hover:#d9efe3; }
+.researches .research-card-actions a:hover, .researches .research-card-actions a:active { color:var(--action-color); background:var(--action-hover); filter:none; }
+.researches .research-card-actions a:focus-visible { outline:2px solid var(--action-color); outline-offset:2px; }
+@media (min-width:901px) and (max-width:991.98px) {
+  #research-list:not(.list-view) .research-card-actions a { padding-inline:4px; }
+  #research-list:not(.list-view) .action-label { gap:3px; }
+}
+@media (pointer:coarse) { .researches .research-card-actions a { min-height:32px; } }
 .venue-stars { display:inline-flex; align-items:center; gap:0; margin-left:6px; padding:2px 6px; border:1px solid #f2dfb8; border-radius:999px; background:#fff4da; color:#bc832c; vertical-align:middle; text-decoration:none; transition:background .2s, border-color .2s; }
 .venue-stars svg { display:block; width:11px; height:11px; flex:none; fill:currentColor; }
 .venue-stars img { display:block; width:auto; height:16px; max-width:100%; }
@@ -64,8 +73,6 @@ bodyClass: "page-researches"
 #research-list.list-view .research-card-image { flex:0 0 32%; max-width:320px; align-self:flex-start; }
 #research-list.list-view .research-card-content { min-width:0; padding:18px 20px; }
 #research-list.list-view .research-card-venue { margin-top:9px; padding:7px 0; }
-#research-list.list-view .research-card-actions { justify-content:flex-start; padding-top:12px; }
-#research-list.list-view .research-card-actions a { flex:0 1 auto; min-width:92px; padding:7px 10px; }
 @media(max-width:600px) {
   .research-toolbar { justify-content:flex-start; margin-top:18px; }
   .research-controls { margin-top:0; }
